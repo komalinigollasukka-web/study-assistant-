@@ -4,7 +4,7 @@ from google import genai
 from google.genai import types
 from google.colab import userdata
 
-client = genai.Client(api_key=userdata.get("gemini"))
+client = genai.Client(api_key=os.getenv("gemini"))
 
 personalities = {
   "Friendly":
